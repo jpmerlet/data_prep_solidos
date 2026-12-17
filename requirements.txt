@@ -1,0 +1,4 @@
+openpyxl>=3.1
+pandas>=2.0
+# optional, enables solidos_long.parquet output:
+# pyarrow>=15

@@ -1,0 +1,14 @@
+# Datos de entrada/salida (no se distribuyen, ver README)
+data/
+
+# Paquete de distribución
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Archivos de bloqueo de Excel
+~$*
